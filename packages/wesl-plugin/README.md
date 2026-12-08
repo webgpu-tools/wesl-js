@@ -107,9 +107,12 @@ import wgsl from "./app.wesl?MOBILE=true&DEBUG=false&static";
 The plugin reads `wesl.toml` to find shader files and dependencies:
 
 ```toml
-weslFiles = ["shaders/**/*.wesl"]
-weslRoot = "shaders"
-dependencies = ["auto"]  # Auto-detect from package.json
+edition = "2026_pre"
+root = "shaders"
+include = ["shaders/**/*.w[eg]sl"]
+# Optional:
+# exclude = ["shaders/scratch/**"]
+# package-manager = "npm"
 ```
 
 ## Prototype Extensions
